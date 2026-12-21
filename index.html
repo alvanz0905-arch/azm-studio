@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AZM Studio — video pendek oleh Alvan ZM</title>
-<meta name="description" content="AZM Studio, portofolio Alvan ZM: animasi 3D cerita kampung, grafik dari kode, dan video tutorial. Pesan video lewat WhatsApp.">
+<meta name="description" content="AZM Studio, portofolio Alvan ZM: animasi 3D cerita kampung, grafik dari kode, lirik & motion graphics, dan video tutorial. Pesan video lewat WhatsApp.">
 <meta name="theme-color" content="#1d1915">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%23f3c94b%22/%3E%3Ctext x=%2232%22 y=%2241%22 font-family=%22Arial Black,Arial%22 font-size=%2222%22 font-weight=%22900%22 text-anchor=%22middle%22 fill=%22%23231d16%22%3EAZM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +17,7 @@
   --fg:oklch(0.95 0.012 85); --muted:oklch(0.74 0.02 75); --border:oklch(0.33 0.015 60);
   --accent:oklch(0.83 0.15 85); --accent-hi:oklch(0.88 0.15 88); --accent-fg:oklch(0.21 0.02 70);
   --rec:oklch(0.66 0.2 28); --ok:oklch(0.8 0.15 150);
-  --k-animasi:oklch(0.77 0.13 28); --k-grafik:oklch(0.79 0.09 230); --k-tutorial:oklch(0.81 0.13 150); --k-stiker:oklch(0.81 0.13 62);
+  --k-animasi:oklch(0.77 0.13 28); --k-grafik:oklch(0.79 0.09 230); --k-tutorial:oklch(0.81 0.13 150); --k-stiker:oklch(0.81 0.13 62); --k-lirik:oklch(0.78 0.12 345);
   --f-display:"Bricolage Grotesque",Georgia,serif; --f-body:"Plus Jakarta Sans",system-ui,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,monospace;
   --t-1:.8rem; --t0:1rem; --t1:1.25rem; --t2:1.5625rem; --t3:1.953rem; --t4:2.441rem; --t5:3.052rem;
   --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:20px; --s6:24px; --s8:32px; --s10:40px; --s12:48px; --s16:64px;
@@ -365,9 +365,9 @@ dialog[open]{animation:muncul var(--in)}
     <main>
       <section class="wrap hero" id="beranda" aria-labelledby="h-utama">
         <div>
-          <p class="kicker mono"><span>portofolio 2026</span><span>animasi 3D</span><span>grafik kode</span><span>tutorial</span></p>
+          <p class="kicker mono"><span>portofolio 2026</span><span>animasi 3D</span><span>grafik kode</span><span>lirik</span><span>tutorial</span></p>
           <h1 id="h-utama">Video pendek yang bikin orang <em>berhenti scroll.</em></h1>
-          <p class="lead">Animasi 3D cerita kampung, grafik yang diketik dari kode, sampai video tutorial. Kamu kasih ide, kami jadiin videonya.</p>
+          <p class="lead">Animasi 3D cerita kampung, grafik & lirik yang diketik dari kode, sampai video tutorial. Kamu kasih ide, kami jadiin videonya.</p>
           <div class="aksi">
             <a class="btn btn-utama wa" href="#" target="_blank" rel="noopener"><svg class="ico"><use href="#i-chat"/></svg>Pesan video lewat WA</a>
             <a class="btn btn-garis" href="#karya">Lihat karya<svg class="ico panah"><use href="#i-panah"/></svg></a>
@@ -507,7 +507,7 @@ dialog[open]{animation:muncul var(--in)}
 <script>
 (() => {
 const $ = (s) => document.querySelector(s);
-const KAT = { animasi: ["Animasi 3D", "var(--k-animasi)"], grafik: ["Grafik & kode", "var(--k-grafik)"], tutorial: ["Tutorial", "var(--k-tutorial)"], stiker: ["Stiker", "var(--k-stiker)"] };
+const KAT = { animasi: ["Animasi 3D", "var(--k-animasi)"], grafik: ["Grafik & kode", "var(--k-grafik)"], lirik: ["Lirik & motion", "var(--k-lirik)"], tutorial: ["Tutorial", "var(--k-tutorial)"], stiker: ["Stiker", "var(--k-stiker)"] };
 const hlsUrl = (k) => `media/hls/${k.id}/v.m3u8`, cuplikan = (k) => `media/cuplikan/${k.id}.mp4`, poster = (k) => `media/poster/${k.id}.jpg`;
 // putar lewat potongan HLS: tidak ada satu file utuh yang bisa diunduh dari halaman
 const HLS = new WeakMap();
