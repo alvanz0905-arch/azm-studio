@@ -4,6 +4,12 @@
 // utama: true = video pertama di bingkai kamera + garis waktu (pilih satu)
 // durasi: m:ss (dipakai garis waktu & kartu)
 window.KARYA = [
+  { id: "wifi-dicuri", judul: "WiFi Dicuri", lengkap: "Jika WiFi Kamu Dicuri Pas Final Bola", kat: "animasi", jenis: "Animasi 3D · komedi perumahan", durasi: "2:49", baru: "2026-12-23",
+    ket: "Pas final bola, routernya digondol maling. Satu komplek ikut ngejar, tapi yang dikejar bukan malingnya, melainkan WiFi-nya." },
+  { id: "jalan-pintas", judul: "Jalan Pintas", lengkap: "Jika Kamu Menemukan Jalan Pintas untuk Menghindari Macet", kat: "animasi", jenis: "Animasi 3D · komedi jalanan", durasi: "2:14", baru: "2026-12-22",
+    ket: "Jalan pintasnya sih pendek, antreannya yang panjang. Pasang papan jalan buntu, malah diikutin konten kreator sampai viral." },
+  { id: "polisi-tidur", judul: "Polisi Tidur", lengkap: "Jika Kamu Pasang Polisi Tidur di Depan Rumah", kat: "animasi", jenis: "Animasi 3D · perumahan Amerika", durasi: "2:28", baru: "2026-12-21",
+    ket: "Motor udah nggak ada yang ngebut di jalan, sekarang ngebutnya di udara. Lapor ketua komplek, dia datang bawa spanduk kejuaraan." },
   { id: "banjir", judul: "Banjir", lengkap: "Jika Kamu Bikin Rumah Anti Banjir", kat: "animasi", jenis: "Animasi 3D · cerita kampung", durasi: "2:39", utama: true,
     ket: "Lantai ditinggiin, airnya ikut tinggi. Pasang lift, listriknya padam. Akhirnya rumahnya dibikin ngapung sekalian." },
   { id: "grafik-hati", judul: "Grafik Hati", lengkap: "Grafik Hati: aku, kamu, dan dia", kat: "grafik", jenis: "Grafik matematika · diketik dari kode", durasi: "0:37",
