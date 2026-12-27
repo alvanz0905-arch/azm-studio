@@ -4,6 +4,8 @@
 // utama: true = video pertama di bingkai kamera + garis waktu (pilih satu)
 // durasi: m:ss (dipakai garis waktu & kartu)
 window.KARYA = [
+  { id: "gerbang-otomatis", judul: "Gerbang Otomatis", lengkap: "Jika Kamu Pasang Gerbang Otomatis", kat: "animasi", jenis: "Animasi 3D · komedi perumahan", durasi: "2:16", baru: "2026-12-27",
+    ket: "Gerbangnya pinter, cuma salah milih majikan. Pasang biar aman, malah malingnya yang disambut." },
   { id: "wifi-dicuri", judul: "WiFi Dicuri", lengkap: "Jika WiFi Kamu Dicuri Pas Final Bola", kat: "animasi", jenis: "Animasi 3D · komedi perumahan", durasi: "2:49", baru: "2026-12-23",
     ket: "Pas final bola, routernya digondol maling. Satu komplek ikut ngejar, tapi yang dikejar bukan malingnya, melainkan WiFi-nya." },
   { id: "jalan-pintas", judul: "Jalan Pintas", lengkap: "Jika Kamu Menemukan Jalan Pintas untuk Menghindari Macet", kat: "animasi", jenis: "Animasi 3D · komedi jalanan", durasi: "2:14", baru: "2026-12-22",
