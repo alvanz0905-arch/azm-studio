@@ -4,6 +4,10 @@
 // utama: true = video pertama di bingkai kamera + garis waktu (pilih satu)
 // durasi: m:ss (dipakai garis waktu & kartu)
 window.KARYA = [
+  { id: "tahun-depan-aja-ya", judul: "Tahun Depan Aja, Ya?", lengkap: "Tahun Depan Aja, Ya? (spesial tahun baru 2027)", kat: "animasi", jenis: "Anime 3D · cerita perantau", durasi: "2:14", baru: "2026-12-31",
+    ket: "Dina selalu ngajak lihat kembang api di bukit. Arga selalu lembur. Sampai suatu tahun, nggak ada lagi yang ngajak." },
+  { id: "penyiram-rumput", judul: "Penyiram Rumput", lengkap: "Jika Kamu Pasang Penyiram Rumput Otomatis", kat: "animasi", jenis: "Animasi 3D · komedi perumahan", durasi: "2:18", baru: "2026-12-31",
+    ket: "Niatnya nyiram rumput, malah ngirim tetangga ke orbit." },
   { id: "gerbang-otomatis", judul: "Gerbang Otomatis", lengkap: "Jika Kamu Pasang Gerbang Otomatis", kat: "animasi", jenis: "Animasi 3D · komedi perumahan", durasi: "2:16", baru: "2026-12-27",
     ket: "Gerbangnya pinter, cuma salah milih majikan. Pasang biar aman, malah malingnya yang disambut." },
   { id: "wifi-dicuri", judul: "WiFi Dicuri", lengkap: "Jika WiFi Kamu Dicuri Pas Final Bola", kat: "animasi", jenis: "Animasi 3D · komedi perumahan", durasi: "2:49", baru: "2026-12-23",
